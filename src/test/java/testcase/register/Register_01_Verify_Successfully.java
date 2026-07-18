@@ -176,4 +176,6 @@ public class Register_01_Verify_Successfully {
     //-->: tùy thuộc vào logic test đoạn sau có phụ thuộc vào đoạn trước bị failed không,
     //nếu có phụ thuộc thì dùng hard assert, nếu không phụ thuộc thì dùng soft assert
     //Ví dụ: line 77
+
+    //Test GitHub
 }
