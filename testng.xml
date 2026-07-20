@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true"
+          name="C:/Users/lavi3/IdeaProjects/Lavie/5.SELENIUM/Selenium-framework/src/test/java/testcase/login/Login_01_Verify_Successfully.java">
+        <classes>
+            <class name="testcase.login.Login_01_Verify_Successfully">
+                <methods>
+                    <include name="testValidLogin"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

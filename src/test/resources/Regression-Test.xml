@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<!--định nghĩa toàn bộ test, chứa toàn bộ test-->
+<suite name="All Test Suite">
+    <listeners>
+        <listener class-name="Listeners.TestListener"></listener>
+    </listeners>
+<!--nhóm test-->
+    <test verbose="2" preserve-order="true"
+          name="Regression Test">
+        <classes>
+<!--    những file test case sẽ được chạy-->
+            <class name="testcase.register.Register_01_Verify_Successfully">
+<!--            những method/ @test (Annotation) được chạy-->
+                <methods>
+                    <include name="testValidRegister"/>
+                </methods>
+            </class>
+            <class name="testcase.login.Login_01_Verify_Successfully">
+                <methods>
+                    <include name="testValidLogin"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,110 @@
+[2026-07-20 20:08:58] [INFO ] Register_01_Verify_Successfully - Starting before suite - initialize extent report
+[2026-07-20 20:08:59] [INFO ] TestListener - onStart
+[2026-07-20 20:08:59] [INFO ] Register_01_Verify_Successfully - Starting before class - initialize web driver
+[2026-07-20 20:09:04] [INFO ] Register_01_Verify_Successfully - Starting before method - create test in extent report for method: testValidRegister
+[2026-07-20 20:09:05] [INFO ] TestListener - onTestStart
+[2026-07-20 20:09:05] [INFO ] Register_01_Verify_Successfully - Truy cập vào trang https://demo1.cybersoft.edu.vn/
+[2026-07-20 20:09:07] [INFO ] Register_01_Verify_Successfully - Truy cập vào trang đăng ký
+[2026-07-20 20:09:07] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho username: 15d189bd-014a-4e19-834b-f21d7ad1b53f
+[2026-07-20 20:09:07] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho password: Sieus@0vutru
+[2026-07-20 20:09:07] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho confirm password: Sieus@0vutru
+[2026-07-20 20:09:08] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho họ tên: Trịnh An Thành
+[2026-07-20 20:09:08] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho email: 15d189bd-014a-4e19-834b-f21d7ad1b53f@gmail.com
+[2026-07-20 20:09:08] [INFO ] Register_01_Verify_Successfully - Nhấn vào nút đăng ký
+[2026-07-20 20:09:08] [INFO ] Register_01_Verify_Successfully - VP1: Kiểm tra đăng ký thành công với message hiển thị trên dialog
+[2026-07-20 20:09:23] [INFO ] TestListener - onTestFailure: testValidRegister - FAILED
+[2026-07-20 20:09:23] [ERROR] TestListener - Exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: swal2-title, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#swal2\-title"}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.125, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\lavi3\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59426}, goog:processID: 27944, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59426/devtoo..., se:cdpVersion: 150.0.7871.125, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7b133ab8f9cbe57b9762a27a08554db9
+[2026-07-20 20:09:24] [INFO ] TestListener - Saved screenshot: C:\Users\lavi3\IdeaProjects\Lavie\5.SELENIUM\Selenium-framework\test-output\screenshots\testValidRegister_20260720_08_09_24.png
+[2026-07-20 20:09:24] [INFO ] Register_01_Verify_Successfully - Starting after method - capture screenshot if test failed for method: testValidRegister
+[2026-07-20 20:09:25] [INFO ] Register_01_Verify_Successfully - Starting after class - quit web driver
+[2026-07-20 20:09:25] [INFO ] Login_01_Verify_Successfully - Starting before class - initialize web driver
+[2026-07-20 20:09:27] [INFO ] Login_01_Verify_Successfully - Starting before method - create test in extent report for method: testValidLogin
+[2026-07-20 20:09:27] [INFO ] TestListener - onTestStart
+[2026-07-20 20:09:33] [INFO ] TestListener - onTestSuccess: testValidLogin - PASSED
+[2026-07-20 20:09:33] [INFO ] Login_01_Verify_Successfully - Starting after method - capture screenshot if test failed for method: testValidLogin
+[2026-07-20 20:09:33] [INFO ] Login_01_Verify_Successfully - Starting after class - quit web driver
+[2026-07-20 20:09:33] [INFO ] TestListener - onFinish
+[2026-07-20 20:09:33] [INFO ] Register_01_Verify_Successfully - Starting after suite - flush extent report
+[2026-07-20 20:10:20] [INFO ] Register_01_Verify_Successfully - Starting before suite - initialize extent report
+[2026-07-20 20:10:20] [INFO ] TestListener - onStart
+[2026-07-20 20:10:20] [INFO ] Register_01_Verify_Successfully - Starting before class - initialize web driver
+[2026-07-20 20:10:22] [INFO ] Register_01_Verify_Successfully - Starting before method - create test in extent report for method: testValidRegister
+[2026-07-20 20:10:23] [INFO ] TestListener - onTestStart
+[2026-07-20 20:10:23] [INFO ] Register_01_Verify_Successfully - Truy cập vào trang https://demo1.cybersoft.edu.vn/
+[2026-07-20 20:10:28] [INFO ] Register_01_Verify_Successfully - Truy cập vào trang đăng ký
+[2026-07-20 20:10:28] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho username: 5478299c-4f97-4ef2-8992-c02e8f1e01cb
+[2026-07-20 20:10:28] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho password: Sieus@0vutru
+[2026-07-20 20:10:29] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho confirm password: Sieus@0vutru
+[2026-07-20 20:10:29] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho họ tên: Trịnh An Thành
+[2026-07-20 20:10:29] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho email: 5478299c-4f97-4ef2-8992-c02e8f1e01cb@gmail.com
+[2026-07-20 20:10:29] [INFO ] Register_01_Verify_Successfully - Nhấn vào nút đăng ký
+[2026-07-20 20:10:29] [INFO ] Register_01_Verify_Successfully - VP1: Kiểm tra đăng ký thành công với message hiển thị trên dialog
+[2026-07-20 20:10:45] [INFO ] TestListener - onTestFailure: testValidRegister - FAILED
+[2026-07-20 20:10:45] [ERROR] TestListener - Exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: swal2-title, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#swal2\-title"}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.125, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\lavi3\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54765}, goog:processID: 24652, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54765/devtoo..., se:cdpVersion: 150.0.7871.125, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 15b9fddf8bfc4d45e0246be97d6a5d90
+[2026-07-20 20:10:45] [INFO ] TestListener - Saved screenshot: C:\Users\lavi3\IdeaProjects\Lavie\5.SELENIUM\Selenium-framework\test-output\screenshots\testValidRegister_20260720_08_10_45.png
+[2026-07-20 20:10:45] [INFO ] Register_01_Verify_Successfully - Starting after method - capture screenshot if test failed for method: testValidRegister
+[2026-07-20 20:10:46] [INFO ] Register_01_Verify_Successfully - Starting after class - quit web driver
+[2026-07-20 20:10:47] [INFO ] Login_01_Verify_Successfully - Starting before class - initialize web driver
+[2026-07-20 20:10:48] [INFO ] Login_01_Verify_Successfully - Starting before method - create test in extent report for method: testValidLogin
+[2026-07-20 20:10:48] [INFO ] TestListener - onTestStart
+[2026-07-20 20:10:53] [INFO ] TestListener - onTestSuccess: testValidLogin - PASSED
+[2026-07-20 20:10:53] [INFO ] Login_01_Verify_Successfully - Starting after method - capture screenshot if test failed for method: testValidLogin
+[2026-07-20 20:10:53] [INFO ] Login_01_Verify_Successfully - Starting after class - quit web driver
+[2026-07-20 20:10:53] [INFO ] TestListener - onFinish
+[2026-07-20 20:10:53] [INFO ] Register_01_Verify_Successfully - Starting after suite - flush extent report
+[2026-07-20 22:47:34] [INFO ] Register_01_Verify_Successfully - Starting before suite - initialize extent report
+[2026-07-20 22:47:35] [INFO ] TestListener - onStart
+[2026-07-20 22:47:35] [INFO ] Register_01_Verify_Successfully - Starting before class - initialize web driver
+[2026-07-20 22:47:42] [INFO ] Register_01_Verify_Successfully - Starting before method - create test in extent report for method: testValidRegister
+[2026-07-20 22:47:42] [INFO ] TestListener - onTestStart
+[2026-07-20 22:47:42] [INFO ] Register_01_Verify_Successfully - Truy cập vào trang https://demo1.cybersoft.edu.vn/
+[2026-07-20 22:47:45] [INFO ] Register_01_Verify_Successfully - Truy cập vào trang đăng ký
+[2026-07-20 22:47:45] [INFO ] NavBarComponent - Click vào element có locator: By.xpath: //h3[text()='Đăng Ký']
+[2026-07-20 22:47:46] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho username: a3300530-97da-4be9-aae4-b559262aaeb9
+[2026-07-20 22:47:46] [INFO ] RegisterPage - Nhập dữ liệu a3300530-97da-4be9-aae4-b559262aaeb9 vào element co locator: By.id: taiKhoan
+[2026-07-20 22:47:46] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho password: Sieus@0vutru
+[2026-07-20 22:47:46] [INFO ] RegisterPage - Nhập dữ liệu Sieus@0vutru vào element co locator: By.id: matKhau
+[2026-07-20 22:47:46] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho confirm password: Sieus@0vutru
+[2026-07-20 22:47:46] [INFO ] RegisterPage - Nhập dữ liệu Sieus@0vutru vào element co locator: By.id: confirmPassWord
+[2026-07-20 22:47:46] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho họ tên: Trịnh An Thành
+[2026-07-20 22:47:46] [INFO ] RegisterPage - Nhập dữ liệu Trịnh An Thành vào element co locator: By.id: hoTen
+[2026-07-20 22:47:46] [INFO ] Register_01_Verify_Successfully - Nhập dữ liệu hợp lệ cho email: a3300530-97da-4be9-aae4-b559262aaeb9@gmail.com
+[2026-07-20 22:47:46] [INFO ] RegisterPage - Nhập dữ liệu a3300530-97da-4be9-aae4-b559262aaeb9@gmail.com vào element co locator: By.id: email
+[2026-07-20 22:47:47] [INFO ] Register_01_Verify_Successfully - Nhấn vào nút đăng ký
+[2026-07-20 22:47:47] [INFO ] RegisterPage - Click vào element có locator: By.xpath: //button[@type='submit']
+[2026-07-20 22:47:47] [INFO ] Register_01_Verify_Successfully - VP1: Kiểm tra đăng ký thành công với message hiển thị trên dialog
+[2026-07-20 22:48:02] [INFO ] TestListener - onTestFailure: testValidRegister - FAILED
+[2026-07-20 22:48:02] [ERROR] TestListener - Exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: swal2-title, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#swal2\-title"}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.125, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\lavi3\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57487}, goog:processID: 26460, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57487/devtoo..., se:cdpVersion: 150.0.7871.125, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: caf4911bb5e2684fd0f96bdb9f2c9ac0
+[2026-07-20 22:48:03] [INFO ] TestListener - Saved screenshot: C:\Users\lavi3\IdeaProjects\Lavie\5.SELENIUM\Selenium-framework\test-output\screenshots\testValidRegister_20260720_10_48_03.png
+[2026-07-20 22:48:03] [INFO ] Register_01_Verify_Successfully - Starting after method - capture screenshot if test failed for method: testValidRegister
+[2026-07-20 22:48:04] [INFO ] Register_01_Verify_Successfully - Starting after class - quit web driver
+[2026-07-20 22:48:05] [INFO ] Login_01_Verify_Successfully - Starting before class - initialize web driver
+[2026-07-20 22:48:06] [INFO ] Login_01_Verify_Successfully - Starting before method - create test in extent report for method: testValidLogin
+[2026-07-20 22:48:06] [INFO ] TestListener - onTestStart
+[2026-07-20 22:48:08] [INFO ] NavBarComponent - Click vào element có locator: By.xpath: //h3[text()='Đăng Nhập']
+[2026-07-20 22:48:08] [INFO ] LoginPage - Nhập dữ liệu testing141 vào element co locator: By.id: taiKhoan
+[2026-07-20 22:48:08] [INFO ] LoginPage - Nhập dữ liệu Carson2309 vào element co locator: By.id: matKhau
+[2026-07-20 22:48:08] [INFO ] LoginPage - Click vào element có locator: By.xpath: //button[@type='submit']
+[2026-07-20 22:48:09] [INFO ] TestListener - onTestSuccess: testValidLogin - PASSED
+[2026-07-20 22:48:09] [INFO ] Login_01_Verify_Successfully - Starting after method - capture screenshot if test failed for method: testValidLogin
+[2026-07-20 22:48:09] [INFO ] Login_01_Verify_Successfully - Starting after class - quit web driver
+[2026-07-20 22:48:10] [INFO ] TestListener - onFinish
+[2026-07-20 22:48:10] [INFO ] Register_01_Verify_Successfully - Starting after suite - flush extent report
