@@ -3,11 +3,11 @@
 <suite name="Failed suite [Gradle suite]" verbose="0">
   <test thread-count="5" name="Gradle test(failed)" verbose="0">
     <classes>
-      <class name="testcase.register.Register_01_Verify_Successfully">
+      <class name="testcase.login.Login_01_Verify_Successfully">
         <methods>
-          <include name="testValidRegister"/>
+          <include name="testValidLogin"/>
         </methods>
-      </class> <!-- testcase.register.Register_01_Verify_Successfully -->
+      </class> <!-- testcase.login.Login_01_Verify_Successfully -->
     </classes>
   </test> <!-- Gradle test(failed) -->
 </suite> <!-- Failed suite [Gradle suite] -->
